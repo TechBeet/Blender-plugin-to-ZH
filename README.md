@@ -3,7 +3,7 @@
 > 精选 Blender 插件的简体中文汉化版本合集
 
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
-[![Blender](https://img.shields.io/badge/Blender-3.0+-orange?style=flat-square&logo=blender)](https://www.blender.org/)
+[![Blender](https://img.shields.io/badge/Blender-5.3-orange?style=flat-square&logo=blender)](https://www.blender.org/)
 
 ---
 
@@ -13,42 +13,45 @@
 
 ## 📦 插件列表
 
-| 插件 | 版本 | 说明 | 汉化版 |
-|------|------|------|--------|
-| [BlenderMCP](Blender-mcp/) | v1.8.0 | 通过 MCP 协议连接 Claude AI，实现 AI 辅助 3D 建模 | ✅ `Blender-mcp_ZH` |
-| [BlenderGIS](BlenderGIS_GIS数据文件导入_v2.2.15/) | v2.2.15 | GIS 数据文件导入 | ✅ `BlenderGIS_ZH.zip` |
-| [Blenderkit](Blenderkit_3D素材库_v3.21.0.260628/) | v3.21.0 | 3D 素材库 | ✅ `Blenderkit_ZH.zip` |
-| [Blosm](Blosm_真实地形数据_v2.7.27/) | v2.7.27 | 真实地形数据 | ✅ `Blosm_ZH.zip` |
-| [Quicksnap](Quicksnap_快速吸附_v1.5.1/) | v1.5.1 | 快速吸附 | ✅ `Quicksnap_ZH.zip` |
-| [Step-importer](Step-importer_STEP文件导入_v1.2.1/) | v1.2.1 | STEP 文件导入 | ✅ `Step-importer_ZH.zip` |
-| [Super-io](Super-io_万能导入导出_v2.2.1/) | v2.2.1 | 万能导入导出 | ✅ `Super-io_ZH.zip` |
+| 插件 | 版本 | 说明 | 原始版 | 汉化版 |
+|------|------|------|--------|--------|
+| [BlenderMCP](Blender-mcp_v2.3/) | v2.3 | 通过 MCP 协议连接 Claude AI，实现 AI 辅助 3D 建模 | ✅ `Blender-mcp.zip` | ✅ `Blender-mcp_ZH.zip` |
+| [BlenderGIS](BlenderGIS_GIS数据文件导入_v2.2.15/) | v2.2.15 | GIS 数据文件导入 | ✅ `BlenderGIS.zip` | ✅ `BlenderGIS_ZH.zip` |
+| [Blendkit](Blenderkit_3D素材库_v3.21.9.261203/) | v3.21.9 | 3D 素材库 | ✅ `Blenderkit.zip` | ✅ `Blenderkit_ZH.zip` |
+| [Blosm](Blosm_真实地形数据_v2.9.0/) | v2.9.0 Pro | 真实地形数据 | ✅ `Blosm.zip` | ✅ `Blosm_ZH.zip` |
+| [LoopTools](LoopTools_网格建模工具集_v4.7.7/) | v4.7.7 | 网格建模工具集，包含多种辅助建模工具 | ✅ `LoopTools.zip` | ✅ `LoopTools_ZH.zip` |
+| [Quicksnap](Quicksnap_快速吸附_v1.5.1/) | v1.5.1 | 快速吸附 | ✅ `Quicksnap.zip` | ✅ `Quicksnap_ZH.zip` |
+| [Step-importer](Step-importer_STEP文件导入_v1.2.1/) | v1.2.1 | STEP 文件导入 | ✅ `Step-importer.zip` | ✅ `Step-importer_ZH.zip` |
+| [Super-io](Super-io_万能导入导出_v2.2.1/) | v2.2.1 | 万能导入导出 | ✅ `Super-io.zip` | ✅ `Super-io_ZH.zip` |
 
 ## 🗂 项目结构
 
 ```
 Blender-plugin-to-ZH/
-├── Blender-mcp/                    # BlenderMCP 插件（含源码）
-│   ├── blender-mcp/                # 原始英文版
-│   ├── Blender-mcp_ZH/             # 简体中文汉化版
-│   └── 安装提示.txt                 # 安装提示
+├── Blender-mcp_v2.3/
+│   ├── Blender-mcp.zip
+│   └── Blender-mcp_ZH.zip
 ├── BlenderGIS_GIS数据文件导入_v2.2.15/
-│   ├── BlenderGIS.zip              # 原始版
-│   └── BlenderGIS_ZH.zip           # 汉化版
-├── Blenderkit_3D素材库_v3.21.0.260628/
-│   ├── Blenderkit.zip              # 原始版
-│   └── Blenderkit_ZH.zip           # 汉化版
-├── Blosm_真实地形数据_v2.7.27/
-│   ├── Blosm.zip                   # 原始版
-│   └── Blosm_ZH.zip                # 汉化版
+│   ├── BlenderGIS.zip
+│   └── BlenderGIS_ZH.zip
+├── Blenderkit_3D素材库_v3.21.9.261203/
+│   ├── Blenderkit.zip
+│   └── Blenderkit_ZH.zip
+├── Blosm_真实地形数据_v2.9.0/
+│   ├── Blosm.zip
+│   └── Blosm_ZH.zip
+├── LoopTools_网格建模工具集_v4.7.7/
+│   ├── LoopTools.zip
+│   └── LoopTools_ZH.zip
 ├── Quicksnap_快速吸附_v1.5.1/
-│   ├── Quicksnap.zip               # 原始版
-│   └── Quicksnap_ZH.zip            # 汉化版
+│   ├── Quicksnap.zip
+│   └── Quicksnap_ZH.zip
 ├── Step-importer_STEP文件导入_v1.2.1/
-│   ├── Step-importe.zip            # 原始版
-│   └── Step-importer_ZH.zip        # 汉化版
+│   ├── Step-importer.zip
+│   └── Step-importer_ZH.zip
 ├── Super-io_万能导入导出_v2.2.1/
-│   ├── Super-io.zip                # 原始版
-│   └── Super-io_ZH.zip             # 汉化版
+│   ├── Super-io.zip
+│   └── Super-io_ZH.zip
 ├── LICENSE
 └── README.md
 ```
@@ -59,21 +62,23 @@ Blender-plugin-to-ZH/
 
 1. 打开 Blender，进入 **编辑（Edit）→ 偏好设置（Preferences）→ 插件（Add-ons）**
 2. 点击 **安装（Install...）** 按钮
-3. 选择对应的 `_ZH.zip` 汉化包文件
+3. 选择对应的 `.zip` 文件（原始版或汉化版）
 4. 在插件列表中勾选启用该插件
+5. 重启 Blender
 
 ### 方法二：手动复制
 
-1. 解压 `_ZH.zip` 文件
+1. 解压 `.zip` 文件
 2. 将解压后的文件夹复制到 Blender 的插件目录：
-   - **Windows**: `%APPDATA%\Blender Foundation\Blender\<版本>\scripts\addons\`
+   - **Windows**: `%APPDATA%\Blender Foundation\Blender\<版本>\scripts\addons\`（传统插件）  
+     或 `%APPDATA%\Blender Foundation\Blender\<版本>\extensions\user_default\`（扩展插件）
    - **macOS**: `~/Library/Application Support/Blender/<版本>/scripts/addons/`
    - **Linux**: `~/.config/blender/<版本>/scripts/addons/`
 3. 重启 Blender，在插件列表中启用
 
 ### BlenderMCP 特殊说明
 
-BlenderMCP 插件需要额外的 Python 环境配置，详见 [Blender-mcp 安装说明](Blender-mcp/blender-mcp/README.md)。
+BlenderMCP 插件需要额外的 Python 环境配置，详见 [Blender-mcp 安装说明](Blender-mcp_v2.3/)。
 
 ## 🤝 贡献
 
