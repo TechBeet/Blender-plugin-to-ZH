@@ -17,7 +17,7 @@
 |------|------|------|--------|--------|
 | [BlenderMCP](Blender-mcp_v2.3/) | v2.3 | 通过 MCP 协议连接 Claude AI，实现 AI 辅助 3D 建模 | ✅ `Blender-mcp.zip` | ✅ `Blender-mcp_ZH.zip` |
 | [BlenderGIS](BlenderGIS_GIS数据文件导入_v2.2.15/) | v2.2.15 | GIS 数据文件导入 | ✅ `BlenderGIS.zip` | ✅ `BlenderGIS_ZH.zip` |
-| [Blendkit](Blenderkit_3D素材库_v3.21.9.261203/) | v3.21.9 | 3D 素材库 | ✅ `Blenderkit.zip` | ✅ `Blenderkit_ZH.zip` |
+| [Blendkit](Blenderkit_3D素材库_v3.21.12.261213/) | v3.21.12 | 3D 素材库 | ✅ `Blenderkit.zip` | ✅ `Blenderkit_ZH.zip` |
 | [Blosm](Blosm_真实地形数据_v2.9.0/) | v2.9.0 Pro | 真实地形数据 | ✅ `Blosm.zip` | ✅ `Blosm_ZH.zip` |
 | [LoopTools](LoopTools_网格建模工具集_v4.7.7/) | v4.7.7 | 网格建模工具集，包含多种辅助建模工具 | ✅ `LoopTools.zip` | ✅ `LoopTools_ZH.zip` |
 | [Quicksnap](Quicksnap_快速吸附_v1.5.1/) | v1.5.1 | 快速吸附 | ✅ `Quicksnap.zip` | ✅ `Quicksnap_ZH.zip` |
@@ -34,7 +34,7 @@ Blender-plugin-to-ZH/
 ├── BlenderGIS_GIS数据文件导入_v2.2.15/
 │   ├── BlenderGIS.zip
 │   └── BlenderGIS_ZH.zip
-├── Blenderkit_3D素材库_v3.21.9.261203/
+├── Blenderkit_3D素材库_v3.21.12.261213/
 │   ├── Blenderkit.zip
 │   └── Blenderkit_ZH.zip
 ├── Blosm_真实地形数据_v2.9.0/
